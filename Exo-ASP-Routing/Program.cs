@@ -34,7 +34,9 @@ namespace Exo_ASP_Routing
                     Action = "Table"
                 });
 
-            app.MapControllerRoute(
+            /* Plus nécessaire car mise en place des RouteAttribute
+             * 
+             * app.MapControllerRoute(
                 name: "Addition",
                 pattern: "Math/Addition/{nb1}/{nb2}",
                 defaults: new { 
@@ -48,7 +50,7 @@ namespace Exo_ASP_Routing
                 defaults: new { 
                     Controller = "Math",
                     Action = "Addition"
-                });
+                });*/
 
             app.MapControllerRoute(
                 name: "default",
