@@ -19,6 +19,8 @@ namespace Exo_ASP_Routing.Controllers
             return result;
         }
 
+        [Route("Math/{nb1}/plus/{nb2}")]
+        [Route("Math/addition/{nb1}/{nb2}")]
         public string Addition(int nb1, int nb2)
         {
             return $"{nb1} + {nb2} = {nb1 + nb2}";
